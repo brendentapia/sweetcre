@@ -1,1 +1,5 @@
 .mcp.json
+node_modules/
+pixel-agents/dist/
+pixel-agents/.server.pid
+/tmp/pixel-agents.log
