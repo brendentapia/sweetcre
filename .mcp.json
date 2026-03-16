@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "shopify-dev-mcp": {
+      "command": "npx",
+      "args": ["-y", "@shopify/dev-mcp@latest"],
+      "env": {
+        "SHOPIFY_ACCESS_TOKEN": "your_admin_api_token"
+      }
+    }
+  }
+}
